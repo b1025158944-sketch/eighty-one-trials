@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Eighty-One Trials</title>
+<meta name="game-version" content="v0.4.2.10-en">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="bg"></canvas>
+  <canvas id="gl"></canvas>
+  <canvas id="cv"></canvas>
+  <!-- 局内顶部 -->
+  <div id="hud" class="hide">
+    <div class="xpbar"><div id="xpfill"></div><span id="lvtxt">1级</span></div>
+    <div class="hudrow">
+      <div class="hpbar"><div id="hpfill"></div><span id="hptxt">0 / 0</span></div>
+      <div id="coinbox"><i class="cico"></i><span id="coin">0</span></div>
+      <div id="timer">00:00</div>
+      <button id="btnPause" class="iconbtn" aria-label="暂停"><i class="ico-pause"></i></button>
+    </div>
+    <div class="hudrow small"><span id="stagetxt">第1关</span><span id="killtxt">击杀 0</span></div>
+    <div id="skillbar"></div>
+    <div id="eqbar"></div>
+    <div id="bossbar" class="hide"><span id="bossname"></span><div><div id="bossfill"></div><span id="bosstxt"></span></div></div>
+  </div>
+  <div id="joy" class="hide"><div id="joyknob"></div></div>
+  <div id="toast"></div>
+  <div id="panel" class="hide"></div>
+</div>
+<script>window.AD_CONFIG={mode:"free"};</script>
+<script src="data/i18n_dict.js"></script>
+<script src="i18n.js"></script>
+<script src="three.min.js"></script>
+<script src="art/atlas.js"></script>
+<script src="art/icons.js"></script>
+<script src="data/looks.js"></script>
+<script src="data/data.js"></script>
+<script src="ads.js"></script>
+<script src="render3d.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
